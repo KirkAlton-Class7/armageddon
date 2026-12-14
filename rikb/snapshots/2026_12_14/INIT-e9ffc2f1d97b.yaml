@@ -1,0 +1,7 @@
+execution_id: INIT-e9ffc2f1d97b
+execution_mode: bootstrap
+analysis_date: "2026-12-14T02:53:55+00:00"
+commit: 24c7b22077f524e1557dd8cbbd9214569a991ae2
+coverage: Tracked tree, file types and root project entry documents; runtime behavior is unverified.
+repository: KirkAlton-Class7/armageddon
+observations: KirkAlton-Class7/armageddon contains 206 tracked paths in the analyzed source tree. The largest recognized file groups are Python (60 .py files), Markdown (42 .md files), Terraform (35 .tf files), shell (15 .sh files), PDF (1 .pdf files), YAML (1 .yml files).

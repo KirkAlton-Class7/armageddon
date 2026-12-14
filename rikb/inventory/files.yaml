@@ -1,0 +1,24 @@
+revision: 24c7b22077f524e1557dd8cbbd9214569a991ae2
+total: 206
+root_landmarks:
+  - README.md
+file_groups:
+  - extension: .py
+    count: 60
+    kind: Python
+  - extension: .md
+    count: 42
+    kind: Markdown
+  - extension: .tf
+    count: 35
+    kind: Terraform
+  - extension: .sh
+    count: 15
+    kind: shell
+  - extension: .pdf
+    count: 1
+    kind: PDF
+  - extension: .yml
+    count: 1
+    kind: YAML
+reproduce: git ls-tree -r --name-only <revision>
